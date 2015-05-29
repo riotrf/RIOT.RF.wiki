@@ -119,6 +119,24 @@ blemin: switch_to_rx
 blemin: add_event_cb
 ```
 
+##### Function: switch_to_rx
+This function switches the device to receive state and configures the corresponding receive buffer (_rx_buf global array). NRF_RADIO is a simple struct of pointers to actual memory addresses of the NRF51.  (check: cpu/nrf51822/include/nrf51.h). Detailed information about the most important NRF_RADIO configuration 'pointers' will be soon added to this wiki.
+ 
+```
+    NRF_RADIO->PACKETPTR = (uint32_t) & (_rx_buf[_rx_next]);
+    NRF_RADIO->TASKS_RXEN = 1;
+```
+
+##### Function: add_event_cb
+The function is used to add an event callback function to the BLE device driver. This function is called within the startup code of the NOMAC layer to register the NOMAC callback function _event_cb() within the same source file.
+```
+    /* ng_nomac: _nomac_thread() */
+    dev->driver->add_event_callback(dev, _event_cb);
+    
+    /* blemin: _add_event_cb() */
+    dev->event_cb = cb;
+```
+ 
 ##### Function: ng_nomac_init
 The function starts a new threat-loop that receives RIOT-OS kernel/core messages.
 ```
@@ -143,5 +161,5 @@ nomac: unable to forward packet of type 0 (sendto == NULL)
 ```
 
 ### Links
-## SDR hardware
+#### SDR hardware
 [ROUNDUP OF SOFTWARE DEFINED RADIOS (hardware)](http://www.rtl-sdr.com/roundup-software-defined-radios/)
