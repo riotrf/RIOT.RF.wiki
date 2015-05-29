@@ -34,14 +34,52 @@ cp /usr/local/lib/libhackrf.so.0.3.0 /usr/local/lib/libhackrf.so.0
 ```
 
 ## Receiving BLE packets in RIOT-OS
-The following BLE packet receiving logs were generated on a NRF51 SoC capturing a default RFduino based BLE device in advertising mode. The DEBUG output was enabled within the ng_nomac.c and core/msg.c source files to get detailed information about the BLE low-level function calls used. Receiving packets from a BLE device in advertising mode will generate a lot(!) of packets/second even though it is only capturing one advertising channel at a time. .
+The following BLE packet receiving logs were generated on a NRF51 SoC capturing a default RFduino based BLE device in advertising mode.
 
+For a better understanding of the low-level functions the DEBUG output was enabled within the following RIOT source files:
+* blemin.c
+* ng_nomac.c
+* core/msg.c
+
+Receiving packets from a BLE device in advertising mode will generate a lot(!) of packets/second even though it is only capturing a single advertising channel at a time. .
+
+#### Setup BLE device
 The following high-level functions are used to setup a BLE device using the ng_nomac network stack/layer:
 ```
 blemin_init(&dev);
 ng_nomac_init(nomac_stack, sizeof(nomac_stack), 5, "nomac", &dev);
 ```
 
+##### Function: blemin_init
+The function is used to prepare all NRF51 specific device configuration settings. Detailed information about the configuration settings will be soon added to this wiki.
+```
+blemin: init
+blemin: switch_to_rx
+blemin: add_event_cb
+```
+
+##### Function: ng_nomac_init
+The function starts a new threat-loop that receives RIOT-OS kernel/core messages.
+```
+nomac: starting main event loop...
+```
+
+#### On receiving a packet from the blemin device (driver)
+```
+nomac: waiting for next incoming message (msg_receive)...
+_msg_receive: 5: _msg_receive.
+_msg_receive: 5: _msg_receive(): No thread in waiting list.
+_msg_receive(): 5: No msg in queue. Going blocked.
+blemin: isr_radio
+msg_send_int: Direct msg copy from 1 to 5.
+nomac: NG_NETDEV_MSG_TYPE_EVENT received
+blemin; isr_event -> ISR_EVENT_RX_DONE
+blemin: receive_data
+Type: ADV_IND  Len: 33  Access Address: 8e89bed6  Advertising Address: c2:5e:38:97:7c:27
+27 7c 97 38 5e c2 08 09 52 46 64 75 69 6e 6f 02 01 06 02 0a 04 03 03 20 22 07 ff 00 00 74 65 6d 70 
+nomac: event triggered -> RX_COMPLETE
+nomac: unable to forward packet of type 0 (sendto == NULL)
+```
 
 ### Links
 ## SDR hardware
