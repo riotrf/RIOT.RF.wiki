@@ -5,7 +5,7 @@
 
 **Bluetooth Low Energy protocol design**
 
-* [[BLE Link Layer states]]
+* [[Link Layer states]]
 
 **RIOT-OS BLE Network Stack**
 
