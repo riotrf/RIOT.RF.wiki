@@ -1,4 +1,3 @@
-## Capturing using Ubertooth One
 ### Ubertooth One transceiver hardware
 Ubertooth One is the USB based hardware platform of Project Ubertooth by Michael Ossmann. Project Ubertooth is an open source wireless development platform suitable for Bluetooth experimentation. Ubertooth ships with a capable BLE (Bluetooth Smart) sniffer and can sniff some data from Basic Rate (BR) Bluetooth Classic connections.
 
