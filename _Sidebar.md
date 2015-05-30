@@ -3,7 +3,7 @@
 * [[Capturing using Ubertooth One]]
 * [[Capturing using SDR hardware]]
 
-**Bluetooth Low Energy protocol design**
+**Bluetooth Low Energy Specification**
 
 * [[Advertising and Data Channel Indices]]
 * [[Link Layer States]]
