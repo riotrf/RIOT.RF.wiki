@@ -6,6 +6,6 @@ The Link Layer has only one packet format used for both advertising channel pack
 4. CRC
 
 #### Preamble
-Advertising channel packets shall have the preamble: **0xAA** (10101010b)
+Advertising channel packets shall have the preamble: **0xAA** (10101010)
 
 The data channel packet preamble is either: **0xAA** (10101010) or **0x55** (01010101) depending on the LSB of the Access Address. If the LSB of the Access Address is 1, the preamble shall be **0x55**, otherwise the preamble shall be **0xAA**.
