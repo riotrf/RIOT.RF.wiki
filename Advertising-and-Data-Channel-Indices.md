@@ -1,7 +1,7 @@
 There are 40 BLE Channels defined within the 2.4GHz ISM band. These RF Channels are allocated into two types of physical channels: advertising and data.
 
-| RF Channel | RF Freq       | Data Channel | Advertising Channel  |
-| ------- |:-------------:| ---------:| -----------------:|
+| RF Channel | RF Center Freq       | Data Channel | Advertising Channel  |
+| ---------- |:--------------------:| ------------:| --------------------:|
 | 0   | 2402 MHz |    | 37 |
 | 1   | 2404 MHz | 0  |    |
 | 2   | 2406 MHz | 1  |    |
