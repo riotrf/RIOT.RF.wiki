@@ -1,0 +1,1 @@
+[ROUNDUP OF SOFTWARE DEFINED RADIOS (hardware)](http://www.rtl-sdr.com/roundup-software-defined-radios/)
