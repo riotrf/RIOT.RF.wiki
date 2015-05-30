@@ -7,6 +7,7 @@
 
 * [[Advertising and Data Channel Indices]]
 * [[Link Layer States]]
+* [[Link Layer packet format]]
 
 **RIOT-OS BLE Network Stack**
 
