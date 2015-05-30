@@ -49,6 +49,18 @@ The advertising channel PDU has a 16-bit header and a variable size payload.
 
 **Length**: Indicates the length of the payload field in octets. The valid range of the Length field shall be 6 to 37 octets.
 
+The advertising channel PDU header is defined as PDU_header type inside the ng_ble.h header file.
+```
+typedef struct __attribute__((packed))
+{
+    uint8_t pdu_type: 4;                   /**< PDU type */
+    uint8_t RFU1:     2;                   /**< Reserved for future use (1) */
+    uint8_t tx_add:   1;                   /**< TXAdd field */
+    uint8_t rx_add:   1;                   /**< TXAdd field */
+    uint8_t length:   6;                   /**< Payload length */
+    uint8_t RFU2:     2;                   /**< Reserved for future use (2) */
+} PDU_header;
+```
 #### PDU: Data Channel
 The Data Channel PDU has a 16 bit header, a variable size payload, and may include a Message Integrity Check (MIC) field.
 
