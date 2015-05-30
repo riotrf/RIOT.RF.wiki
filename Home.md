@@ -4,4 +4,4 @@ This wiki is the main source of documentation for developers working with (or co
 
 This wiki was also created with the intention to support the Google Summer of Code 2015 project "Support for Bluetooth Low Energy in RIOT". You can find the official project abstract [here](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/jameshollister/5668600916475904).
 
-Some of the texts and graphics included in this wiki were shamelessly copied from PDF documentation files, others wikis or git repositories simply to make the distributed information easily accessible.   
+Some of the texts and graphics included in this wiki were shamelessly copied from documentation files, other wiki and git repositories simply to make the distributed information easily accessible.
