@@ -1,3 +1,4 @@
+![logo](http://www.riot-os.org/images/logo-large.png)
 # Welcome to the RIOT BLE dev wiki
 
 ## Capturing Bluetooth Low Energy with Ubertooth One
