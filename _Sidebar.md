@@ -9,4 +9,6 @@
 * [[Sending BLE packets]]
 * [[List of relevant source files]]
 
-**Links and Technical References**
+**Links and References**
+* [[Links]]
+* [[References]]
