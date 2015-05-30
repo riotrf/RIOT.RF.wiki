@@ -24,7 +24,7 @@ make
 make install
 ```
 
-Rename the libhackrf shared object file if you run into errors starting on of the hackrf tools
+Rename the libhackrf shared object file if you run into errors starting one of the hackrf tools
 ```
 rm /usr/local/lib/libhackrf.so.0
 cp /usr/local/lib/libhackrf.so.0.3.0 /usr/local/lib/libhackrf.so.0
