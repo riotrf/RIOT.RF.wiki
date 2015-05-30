@@ -1,28 +1,33 @@
-The tool ubertooth-btle is used to capture BLE packets. Please refer the programm help (-h) for further information about availible options.
+### SDR transceiver hardware
+Your SDR device must offer a minimum Sample rate of 4.000.000 samples/sec and Frequencies around 2.4 GHz. The SDR device as well should be usable as GNU Radio osmocom/osmosdr source device. The HackRF One SDR was used for all GNU Radio related tasks described within this document. Other SDRs should also work well.     
+
+### Get your tools ready
+Make sure you have the required dependencies installed
 ```
-ubertooth-btle -f
+apt-get install build-essential cmake libusb-1.0-0-dev`
 ```
 
-This is a sample of a captured default RFduino device in BLE advertising state:
+Install the latest GNU Radio version and osmosdr library
 ```
-systime=1432885342 freq=2402 addr=8e89bed6 delta_t=88.685 ms
-40 21 27 7c 97 38 5e c2 08 09 52 46 64 75 69 6e 6f 02 01 06 02 0a 04 03 03 20 22 07 ff 00 00 74 65 6d 70 94 aa 26 
-Advertising / AA 8e89bed6 (valid)/ 33 bytes
-    Channel Index: 37
-    Type:  ADV_IND
-    AdvA:  c2:5e:38:97:7c:27 (random)
-    AdvData: 08 09 52 46 64 75 69 6e 6f 02 01 06 02 0a 04 03 03 20 22 07 ff 00 00 74 65 6d 70
-        Type 09 (Complete Local Name)
-           RFduino
-        Type 01 (Flags)
-           00000110
-        Type 0a (Tx Power Level)
-           4 dBm
-        Type 03
-            20 22
-        Type ff
-            00 00 74 65 6d 70
+apt-get install gnuradio
+apt-get install libgnuradio-osmosdr0.1.3
+```
 
-    Data:  27 7c 97 38 5e c2 08 09 52 46 64 75 69 6e 6f 02 01 06 02 0a 04 03 03 20 22 07 ff 00 00 74 65 6d 70
-    CRC:   94 aa 26
+Fetch the latest hackrf source code from github and build it using cmake
 ```
+git clone https://github.com/mossmann/hackrf.git
+cd hackrf/host
+mkdir build
+cd build
+cmake ..
+make
+make install
+```
+
+Rename the libhackrf shared object file if you run into errors starting on of the hackrf tools
+```
+rm /usr/local/lib/libhackrf.so.0
+cp /usr/local/lib/libhackrf.so.0.3.0 /usr/local/lib/libhackrf.so.0
+```
+
+GNU Radio python code for capturing and parsing BLE packets will be added to this wiki soon. The capturing and parsing code still needs some optimizations.
