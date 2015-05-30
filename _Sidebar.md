@@ -3,6 +3,10 @@
 * [[Capturing using Ubertooth One]]
 * [[Capturing using SDR hardware]]
 
+**Bluetooth Low Energy protocol design**
+
+* [[BLE specification]]
+
 **RIOT-OS BLE Network Stack**
 
 * [[Receiving BLE packets]]
