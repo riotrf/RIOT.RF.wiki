@@ -5,8 +5,8 @@
 
 **RIOT-OS BLE Network Stack**
 
-* [[Receiving BLE packets in RIOT-OS]]
-* [[Sending BLE packets in RIOT-OS]]
-* [[List of relevant RIOT-OS source files]]
+* [[Receiving BLE packets]]
+* [[Sending BLE packets]]
+* [[List of relevant source files]]
 
 **Links and Technical References**
