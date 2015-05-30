@@ -7,13 +7,13 @@
 
 * [[Advertising and Data Channel Indices]]
 * [[Link Layer States]]
-* [[Link Layer packet format]]
+* [[Link Layer Packet Format]]
 
 **RIOT-OS BLE Network Stack**
 
 * [[Receiving BLE packets]]
 * [[Sending BLE packets]]
-* [[List of relevant source files]]
+* [[List of relevant Source files]]
 
 **Links and References**
 * [[Links]]
