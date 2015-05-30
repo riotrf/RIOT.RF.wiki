@@ -1,4 +1,3 @@
-### BLE Link Layer states
 The operation of the Link Layer can be described in terms of a state machine with the following five states:
 * Standby State
 * Advertising State
