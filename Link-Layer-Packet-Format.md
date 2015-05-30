@@ -8,7 +8,7 @@ The Link Layer has only one packet format used for both advertising channel pack
 #### Preamble
 The advertising channel packet preamble is: **0xAA** (10101010)
 
-The data channel packet preamble is either: **0xAA** (10101010) or **0x55** (01010101) depending on the LSB of the Access Address.
+The data channel packet preamble is either: **0xAA** (10101010) or **0x55** (01010101)
 
 If the LSB of the Access Address is 1, the preamble shall be: **0x55**
 
