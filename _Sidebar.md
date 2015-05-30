@@ -5,6 +5,7 @@
 
 **Bluetooth Low Energy protocol design**
 
+* [[Advertising and Data Channel Indices]]
 * [[Link Layer States]]
 
 **RIOT-OS BLE Network Stack**
