@@ -5,6 +5,7 @@ The Link Layer has only one packet format used for both advertising channel pack
 3. PDU
 4. CRC
 
+[[images/Fig2.1-Link_Layer_packet.png]]
 #### Preamble
 The advertising channel packet preamble is: **0xAA**
 
@@ -38,6 +39,9 @@ When a packet is transmitted in an advertising physical channel, the PDU shall b
 
 #### PDU: Advertising Channel
 The advertising channel PDU has a 16-bit header and a variable size payload.
+[[images/Fig2.2-Adv_channel_PDU.png]]
+
+[[images/Fig2.3-Adv_channel_PDU_header.png]]
 
 **PDU Type**: Indicates the PDU type of the advertising channel packet
 
