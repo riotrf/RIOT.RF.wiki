@@ -65,6 +65,28 @@ typedef struct __attribute__((packed))
     uint8_t RFU2:     2;                   /**< Reserved for future use (2) */
 } PDU_header;
 ```
+#### PDU: Connection Request
+Connection request packets are sent from a device which wishes to initiate a connection with an advertising device.
+
+![CONNECT_REQ PDU](http://i.imgur.com/BgghPzA.png)
+
+**InitA**: Initiators public or random device address
+
+**AdvA**: Advertising devices public or random device address
+
+**LLData**
+  * **AA**: The link layer connection's access address
+  * **CRCInit**: Initialization value for the CRC calculation
+  * **WinSize**: The *transmitWindowSize* value
+  * **WinOffset**: The *transmitWindowOffset* value
+  * **Interval**: Connection interval of data connection
+  * **Latency**: The *connSlaveLatency* value
+  * **Timeout**: The *connSupervisionTimeout* value
+  * **ChM**: Channel map which indicates Used and Unused data channels. LSB represents data channel index 0. A bit value of 0 indicates that the channel is Unused and a bit value of 1 indicates that the channel is Used.
+  * **Hop**: *hopIncrement* used in the data channel selection algorithm. Random value in the range of 5 to 16.
+  * **SCA**: used to determine the worst case Master's sleep clock accuracy.
+
+
 #### PDU: Data Channel
 The Data Channel PDU has a 16 bit header, a variable size payload, and may include a Message Integrity Check (MIC) field.
 
