@@ -20,4 +20,4 @@
 * [[References]]
 
 **Important notes and challenges**
-*[[ Important notes and challenges]]
+* [[ Important notes and challenges]]
