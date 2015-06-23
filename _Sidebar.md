@@ -18,3 +18,6 @@
 **Links and References**
 * [[Links]]
 * [[References]]
+
+**Important notes and challenges**
+*[[ Important notes and challenges]]
