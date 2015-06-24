@@ -68,7 +68,7 @@ typedef struct __attribute__((packed))
 #### PDU: Connection Request
 Connection request packets are sent from a device which wishes to initiate a connection with an advertising device.
 
-![CONNECT_REQ PDU](http://i.imgur.com/BgghPzA.png)
+![CONNECT_REQ PDU](http://i.imgur.com/t342P93.png?1)
 
 **InitA**: Initiators public or random device address
 
